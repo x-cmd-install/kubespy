@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 30 | 1 | 0 | 0 | 32 |
-| last60d | 2026-10-13 | 0 | 77 | 1 | 1 | 0 | 78 |
-| 90d | 2026-09-13 | 0 | 112 | 1 | 1 | 0 | 112 |
-| last180d | 2026-06-15 | 0 | 123 | 1 | 2 | 0 | 125 |
-| 360d | 2025-12-17 | 0 | 142 | 1 | 3 | 0 | 142 |
-| last720d | 2024-12-22 | 0 | 252 | 2 | 6 | 4 | 252 |
+| 30d | 2026-11-13 | 0 | 30 | 1 | 0 | 0 | 25 |
+| last60d | 2026-10-14 | 0 | 76 | 1 | 1 | 0 | 67 |
+| 90d | 2026-09-14 | 0 | 110 | 1 | 1 | 0 | 105 |
+| last180d | 2026-06-16 | 0 | 123 | 1 | 2 | 0 | 125 |
+| 360d | 2025-12-18 | 0 | 141 | 1 | 3 | 0 | 141 |
+| last720d | 2024-12-23 | 0 | 252 | 2 | 6 | 4 | 252 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for kubespy lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:20:37Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T15:08:17Z._
