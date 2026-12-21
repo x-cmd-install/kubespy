@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.6.3` (2024-04-09)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-21
 - **Assets in release**: 7
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 308 · **Open PRs**: 2 · **Closed issues**: 42 · **Open issues**: 13 · **Commits**: 337
+- **Releases**: 8 · **Merged PRs**: 309 · **Open PRs**: 1 · **Closed issues**: 42 · **Open issues**: 13 · **Commits**: 338
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 31 | 1 | 0 | 0 | 33 |
-| last60d | 2026-10-21 | 0 | 73 | 1 | 0 | 0 | 75 |
-| 90d | 2026-09-21 | 0 | 113 | 1 | 1 | 0 | 113 |
-| last180d | 2026-06-23 | 0 | 131 | 1 | 2 | 0 | 133 |
-| 360d | 2025-12-25 | 0 | 149 | 1 | 3 | 0 | 149 |
-| last720d | 2024-12-30 | 0 | 260 | 2 | 6 | 4 | 260 |
+| 30d | 2026-11-21 | 0 | 32 | 0 | 0 | 0 | 25 |
+| last60d | 2026-10-22 | 0 | 72 | 0 | 0 | 0 | 67 |
+| 90d | 2026-09-22 | 0 | 112 | 0 | 1 | 0 | 105 |
+| last180d | 2026-06-24 | 0 | 132 | 0 | 2 | 0 | 134 |
+| 360d | 2025-12-26 | 0 | 149 | 0 | 3 | 0 | 147 |
+| last720d | 2024-12-31 | 0 | 261 | 1 | 6 | 4 | 261 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for kubespy lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:55:39Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:23:18Z._
