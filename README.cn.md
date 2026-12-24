@@ -52,18 +52,18 @@ x install kubespy
 
 ## 累计统计
 
-- **发布数**: 8 · **已合并 PR**: 312 · **开放 PR**: 1 · **已关闭 issue**: 42 · **开放 issue**: 13 · **提交数**: 341
+- **发布数**: 8 · **已合并 PR**: 314 · **开放 PR**: 3 · **已关闭 issue**: 42 · **开放 issue**: 13 · **提交数**: 343
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 34 | 0 | 0 | 0 | 28 |
-| last60d | 2026-10-24 | 0 | 71 | 0 | 0 | 0 | 70 |
-| 90d | 2026-09-24 | 0 | 109 | 0 | 1 | 0 | 108 |
-| last180d | 2026-06-26 | 0 | 135 | 0 | 2 | 0 | 137 |
-| 360d | 2025-12-28 | 0 | 152 | 0 | 3 | 0 | 150 |
-| last720d | 2025-01-02 | 0 | 264 | 1 | 6 | 4 | 264 |
+| 30d | 2026-11-24 | 0 | 33 | 2 | 0 | 0 | 30 |
+| last60d | 2026-10-25 | 0 | 73 | 2 | 0 | 0 | 72 |
+| 90d | 2026-09-25 | 0 | 110 | 2 | 1 | 0 | 110 |
+| last180d | 2026-06-27 | 0 | 137 | 2 | 2 | 0 | 139 |
+| 360d | 2025-12-29 | 0 | 154 | 2 | 3 | 0 | 152 |
+| last720d | 2025-01-03 | 0 | 266 | 3 | 6 | 4 | 266 |
 
 ## Release 资产
 
@@ -77,6 +77,16 @@ x install kubespy
 | [kubespy-v0.6.3-windows-amd64.tar.gz](https://github.com/pulumi/kubespy/releases/download/v0.6.3/kubespy-v0.6.3-windows-amd64.tar.gz) | 26.8 MiB | `native/win/x64` |
 | [kubespy-v0.6.3-windows-arm64.tar.gz](https://github.com/pulumi/kubespy/releases/download/v0.6.3/kubespy-v0.6.3-windows-arm64.tar.gz) | 24.9 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/kubespy) 上共有 **14** 个发行版报告此项目。**13** 个 ✅ 已是最新上游版本，**0** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.6.3` | ✅ latest |
+| Nix unstable | `0.6.3` | ✅ latest |
+| openSUSE Tumbleweed | `0.6.3` | ✅ latest |
+
 ## 改进这些数据
 
 kubespy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `kubespy` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -86,4 +96,4 @@ kubespy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:40:13Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T07:02:49Z._
